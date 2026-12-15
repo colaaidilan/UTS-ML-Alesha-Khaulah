@@ -1,0 +1,7 @@
+Model A,Model B,Statistik,P-Value,P-Value (Holm),Kesimpulan
+Logistic Regression,Decision Tree,0.0,6.103515625e-05,0.0003662109375,Berbeda signifikan
+Logistic Regression,Random Forest,0.0,6.103515625e-05,0.0003662109375,Berbeda signifikan
+Logistic Regression,SVM,0.0,6.103515625e-05,0.0003662109375,Berbeda signifikan
+Decision Tree,Random Forest,0.0,6.103515625e-05,0.0003662109375,Berbeda signifikan
+Decision Tree,SVM,0.0,6.103515625e-05,0.0003662109375,Berbeda signifikan
+Random Forest,SVM,0.0,6.103515625e-05,0.0003662109375,Berbeda signifikan
