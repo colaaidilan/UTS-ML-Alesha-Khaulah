@@ -29,7 +29,16 @@ File yang digunakan dalam penelitian ini adalah `online_shoppers_intention.csv`.
 
 ## 5. Lisensi
 
-Lisensi penggunaan dataset mengikuti ketentuan yang tercantum pada halaman resmi UCI Machine Learning Repository. Periksa ketentuan tersebut sebelum menggunakan atau mendistribusikan ulang dataset.
+Dataset ini menggunakan lisensi Creative Commons Attribution 4.0 International (CC BY 4.0).
+
+Dataset dapat digunakan, dibagikan, dan diadaptasi dengan tetap memberikan atribusi kepada pembuat dataset.
+
+**Sitasi dataset:**
+
+Sakar, C., & Kastro, Y. (2018). Online Shoppers Purchasing Intention Dataset. UCI Machine Learning Repository. https://doi.org/10.24432/C5F88Q
+
+Sumber lisensi:
+https://creativecommons.org/licenses/by/4.0/
 
 ## 6. Penggunaan dalam Penelitian
 
@@ -62,6 +71,14 @@ B3055EE355F59134D851D32641183CB4A8B45DEF7124D2F50442A042F358E0D9
 ```
 
 Hash digunakan untuk memverifikasi integritas file dataset agar perubahan pada file dapat diketahui.
+
+**Pembagian Data:**
+- Training: 80% (9.864 baris).
+- Testing: 20% (2.466 baris).
+- Random State: 42.
+- Stratifikasi: Menggunakan variabel target `Revenue`.
+
+Pembagian data dilakukan menggunakan fungsi `train_test_split` dari Scikit-learn.
 
 **Distribusi data target:**
 
