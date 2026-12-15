@@ -68,6 +68,13 @@ Berdasarkan hasil evaluasi, Random Forest memperoleh F1-Score tertinggi sebesar 
 
 Replikasi dilakukan dengan menggunakan algoritma Random Forest dan Support Vector Machine (SVM).
 
+Referensi penelitian:
+Alamsyah, R., & Wahyuni, S. (2024). Using Random Forest and Support Vector Machine Algorithms to Predict Online Shopper Purchase Intention from E-Commerce Session Data. International Journal for Applied Information Management, 4(2), 84–96.
+
+DOI: https://doi.org/10.47738/ijaim.v4i2.81
+
+Hasil yang disajikan pada tabel merupakan hasil eksperimen ulang yang dilakukan dalam proyek ini, sehingga dapat berbeda dari hasil penelitian asli.
+
 Hasil evaluasi pada data testing:
 
 | Metrik | Random Forest | SVM |
@@ -88,8 +95,6 @@ UTS-Online-Shoppers/
 │   └── README.md
 ├── dataset/
 │   └── online_shoppers_intention.csv
-├── notebook/
-│   └── UTS_Online_Shoppers.ipynb
 ├── notebooks/
 │   ├── 01_eda.ipynb
 │   ├── 02_model.ipynb
@@ -111,13 +116,13 @@ UTS-Online-Shoppers/
 1. Clone repository:
 
 ```bash
-git clone URL_REPOSITORY
+git clone https://github.com/colaaidilan UTS-ML-Alesha-Khaulah.git
 ```
 
 2. Masuk ke folder proyek:
 
 ```bash
-cd UTS-Online-Shoppers
+cd UTS-ML-Alesha-Khaulah
 ```
 
 3. Install library yang dibutuhkan:
@@ -147,9 +152,10 @@ Dokumentasi penggunaan AI selama pengerjaan proyek dapat dilihat pada file `AI-U
 
 ## 10. Pembagian Tugas Kelompok
 
-| Anggota | NIM | Pembagian Tugas |
+| No. | Nama Anggota | NIM | Pembagian Tugas |
+|---|---|---|---|
 | 1 | Alesha Ezzahtanissa | 251552010006 | Menyusun laporan penelitian berdasarkan hasil pengolahan data, implementasi model, dan analisis evaluasi. |
-| 2 | Khaulah Aidilan Affah | 251552010013 | Melakukan pengolahan dan analisis dataset, implementasi model Machine Learning, evaluasi performa, serta uji statistik dan dokumentasi hasil penelitian. |
+| 2 | Khaulah Aidilan Affah | 251552010013 | Melakukan pengolahan dan analisis dataset, implementasi model Machine Learning, evaluasi performa, uji statistik, dan dokumentasi hasil penelitian. |
 
 ## 11. Kesimpulan
 
